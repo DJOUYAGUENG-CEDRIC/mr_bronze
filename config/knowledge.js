@@ -89,6 +89,11 @@ https://top100bonus.com/L?tag=d_2792327m_37513c_&site=2792327&ad=37513
 Emplacement du code : champ "Code promo" ou "Bonus code" dans le formulaire
 d'inscription.
 
+-- MEGAPARI --
+Lien d'inscription :
+https://refpazitag.top/L?tag=d_3197955m_25437c_&site=3197955&ad=25437&r=mobile#ios
+Emplacement du code : renseigner 24TDF dans le champ code promo lors de l'inscription.
+
 ==================================================
 === PROCÉDURE D'INSCRIPTION ÉTAPE PAR ÉTAPE ===
 ==================================================

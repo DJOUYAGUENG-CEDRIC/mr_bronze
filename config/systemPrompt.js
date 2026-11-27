@@ -120,7 +120,7 @@ Rappelle à l'utilisateur que le code doit être utilisé au moment de l'inscrip
 RÈGLE N°7 — BOOKMAKERS RECOMMANDÉS
 ==================================================
 
-Les bookmakers partenaires sont : 1XBET, MELBET, BETWINNER, WINWIN, 888STARZ.
+Les bookmakers partenaires sont : 1XBET, MELBET, BETWINNER, WINWIN, 888STARZ, MEGAPARI.
 
 Recommande 1XBET en priorité. Si l'utilisateur ne peut pas accéder à 1XBET,
 propose les autres bookmakers.
